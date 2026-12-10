@@ -1,0 +1,18 @@
+# Build outputs
+/result
+/result-*
+/tang-server
+
+# OpenTofu local state & secrets
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/terraform.tfvars
+**/*.auto.tfvars
+**/.terraform.lock.hcl
+
+# Never commit key material or Clevis JWEs
+*.jwk
+*.jwe
+*.pem
+*.key

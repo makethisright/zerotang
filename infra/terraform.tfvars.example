@@ -1,0 +1,9 @@
+# Copy to infra/terraform.tfvars (gitignored) and customize for your GCP project.
+
+project_id      = "your-zerotang-project"
+billing_account = "0116B5-78515E-C55893"
+region          = "europe-west1"
+
+# Set to true to have OpenTofu create the project and link billing_account:
+# create_project = true
+# org_id         = "123456789012"
