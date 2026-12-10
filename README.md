@@ -1,5 +1,3 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
-
 # zerotang
 
 Minimal, pure-Go (`CGO_ENABLED=0`) Tang server built on [`github.com/anatol/tang.go`](https://github.com/anatol/tang.go) for unattended early-boot decryption of **NixOS + ZFS native encryption** and **LUKS** volumes using stock `clevis-pin-tang` over hybrid post-quantum **TLS 1.3 (`X25519MLKEM768`)**.
